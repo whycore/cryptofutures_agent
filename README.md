@@ -11,6 +11,16 @@
 
 ---
 
+## 👤 Siapa "Komandan" (Target User)?
+
+Sistem *Crypto-AI Strategist* ini didesain khusus untuk Anda (sebagai "Komandan"), yaitu:
+- **Scalper & Intraday Trader Futures**: Anda yang mencari keuntungan harian atau volatilitas mendadak di pasar ber-leverage (khusus platform Binance Futures USDT-M).
+- **Pengambil Keputusan Independen**: Anda tidak ingin *AI Blackbox* yang melalukan auto-trade (bot yang mengeksekusi uang Anda otomatis). Anda hanya butuh radar dan penasihat strategis (sniper spotter).
+- **Disiplin terhadap Target & Cut-Loss**: Trader yang memahami bahwa probabilitas tidak selalu 100%, sehingga membutuhkan asisten yang objektif dan dingin (tanpa emosi) untuk menarik Anda dari kerugian via parameter proteksi seperti *Hard Stop Loss*.
+- **Trader Semi-Fundamental**: Anda yang mengutamakan Technical Analysis tapi butuh sekilas data fundamental pendukung (seperti rilis token *unlock* atau narasi/tren makro yang diusung oleh koin).
+
+---
+
 ## 🎯 Fitur Utama
 
 1. **Market Scanner** (`market_scanner.py`): Scanner canggih untuk menganalisa peluang volatilitas, koin yang sedang breakout, dan penyedia sentimen secara cepat.
