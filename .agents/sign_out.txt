@@ -1,0 +1,1417 @@
+=== Ticker ===
+/Users/wahyusud/Documents/code/trading-chart/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+{
+  "symbol": "SIGN/USDT",
+  "last": 0.04675,
+  "bid": null,
+  "ask": null,
+  "high_24h": 0.05372,
+  "low_24h": 0.04467,
+  "volume_24h": 12089350963.0,
+  "quote_volume_24h": 595871546.78981,
+  "change_24h_pct": -4.436,
+  "vwap": 0.049289,
+  "timestamp": "2026-03-07T09:09:32.311Z"
+}
+=== 15m Breakout ===
+/Users/wahyusud/Documents/code/trading-chart/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+📊 Analyzing SIGN/USDT on 15m...
+{
+  "symbol": "SIGN/USDT",
+  "timeframe": "15m",
+  "exchange": "binance",
+  "time": "2026-03-07T09:09:42.442393+00:00",
+  "overall_bias": "\ud83d\udd34 BEARISH (72.7% bear)",
+  "bull_score": 1.5,
+  "bear_score": 4.0,
+  "indicators": {
+    "rsi": {
+      "value": 43.27,
+      "zone": "BEARISH",
+      "warning": null,
+      "bias": "BEARISH"
+    },
+    "stoch_rsi": {
+      "k": 9.45,
+      "d": 5.71,
+      "cross": "NONE",
+      "zone": "OVERSOLD"
+    },
+    "rsi_divergence": {
+      "divergence": "NONE",
+      "type": null,
+      "strength": "WEAK"
+    },
+    "bollinger": {
+      "upper": 0.051311,
+      "middle": 0.048441,
+      "lower": 0.045571,
+      "squeeze": false,
+      "position": "LOWER",
+      "width": 11.849766
+    },
+    "macd": {
+      "macd": -0.000282,
+      "signal": 8.5e-05,
+      "histogram": -0.000368,
+      "cross": "NONE",
+      "above_zero": "False",
+      "momentum": "\ud83d\udfe1 Bearish Decelerating"
+    },
+    "vwap": {
+      "vwap": 0.04797,
+      "price_vs_vwap": "BELOW",
+      "diff_pct": -2.543,
+      "bias": "BEARISH"
+    },
+    "ema": {
+      "ema_9": 0.047496,
+      "ema_21": 0.047966,
+      "ema_50": 0.04804,
+      "ema_100": 0.047101,
+      "ema_200": 0.044237,
+      "price": 0.04675,
+      "trend": "BULLISH",
+      "stack": "\ud83d\udd34 PERFECT BEAR STACK"
+    },
+    "adx": {
+      "adx": 29.98,
+      "regime": "TRENDING",
+      "direction": "BULLISH",
+      "di_plus": 26.12,
+      "di_minus": 21.81
+    },
+    "atr": {
+      "atr": 0.001573,
+      "atr_pct": 3.364,
+      "sl_long": 0.044391,
+      "sl_short": 0.049109
+    },
+    "candle_patterns": {
+      "patterns": [],
+      "signal": "NONE"
+    }
+  },
+  "structure": {
+    "sr_levels": {
+      "price": 0.04675,
+      "resistance": [
+        0.04819,
+        0.04846,
+        0.04965
+      ],
+      "support": [
+        0.04637,
+        0.04628,
+        0.04601
+      ]
+    },
+    "breakout": {
+      "status": "\u23f8\ufe0f CONSOLIDATION",
+      "direction": "WAIT",
+      "range_high": 0.05253,
+      "range_low": 0.04467,
+      "vol_spike": "False",
+      "vol_ratio": 0.44
+    }
+  },
+  "manipulation": {
+    "wick_traps": {
+      "detected": true,
+      "traps": [
+        {
+          "type": "\ud83d\udfe2 BULLISH WICK TRAP",
+          "detail": "Wick swept support 0.04637 but closed above \u2014 MM swept longs, expect reversal UP",
+          "level_swept": 0.04637,
+          "wick_low": 0.04467,
+          "candle_idx": -3,
+          "action": "LONG after confirmation"
+        },
+        {
+          "type": "\ud83d\udfe2 BULLISH WICK TRAP",
+          "detail": "Wick swept support 0.04628 but closed above \u2014 MM swept longs, expect reversal UP",
+          "level_swept": 0.04628,
+          "wick_low": 0.04467,
+          "candle_idx": -3,
+          "action": "LONG after confirmation"
+        },
+        {
+          "type": "\ud83d\udfe2 BULLISH WICK TRAP",
+          "detail": "Wick swept support 0.04601 but closed above \u2014 MM swept longs, expect reversal UP",
+          "level_swept": 0.04601,
+          "wick_low": 0.04467,
+          "candle_idx": -3,
+          "action": "LONG after confirmation"
+        }
+      ],
+      "warning": "\ud83c\udff4\u200d\u2620\ufe0f LIQUIDITY SWEEP DETECTED \u2014 Entry AFTER sweep, not before!"
+    },
+    "hunt_targets": {
+      "round_number_levels": [
+        {
+          "level": 0.047,
+          "side": "ABOVE",
+          "dist_pct": 0.53,
+          "risk": "\ud83c\udfaf HIGH"
+        },
+        {
+          "level": 0.046,
+          "side": "BELOW",
+          "dist_pct": 1.6,
+          "risk": "\ud83c\udfaf HIGH"
+        },
+        {
+          "level": 0.048,
+          "side": "ABOVE",
+          "dist_pct": 2.67,
+          "risk": "\u26a0\ufe0f MEDIUM"
+        },
+        {
+          "level": 0.045,
+          "side": "BELOW",
+          "dist_pct": 3.74,
+          "risk": "\u26a0\ufe0f MEDIUM"
+        },
+        {
+          "level": 0.049,
+          "side": "ABOVE",
+          "dist_pct": 4.81,
+          "risk": "\u26a0\ufe0f MEDIUM"
+        }
+      ],
+      "sl_cluster_zones": [
+        {
+          "level": 0.045898,
+          "type": "\ud83d\udd34 LONG SL CLUSTER",
+          "detail": "Retail SL below support 0.0464 \u2014 bandar sweeps here",
+          "dist_from_price_pct": 1.82
+        },
+        {
+          "level": 0.045808,
+          "type": "\ud83d\udd34 LONG SL CLUSTER",
+          "detail": "Retail SL below support 0.0463 \u2014 bandar sweeps here",
+          "dist_from_price_pct": 2.01
+        },
+        {
+          "level": 0.045538,
+          "type": "\ud83d\udd34 LONG SL CLUSTER",
+          "detail": "Retail SL below support 0.046 \u2014 bandar sweeps here",
+          "dist_from_price_pct": 2.59
+        },
+        {
+          "level": 0.048662,
+          "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+          "detail": "Retail SL above resistance 0.0482 \u2014 bandar sweeps here",
+          "dist_from_price_pct": 4.09
+        },
+        {
+          "level": 0.048932,
+          "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+          "detail": "Retail SL above resistance 0.0485 \u2014 bandar sweeps here",
+          "dist_from_price_pct": 4.67
+        },
+        {
+          "level": 0.050122,
+          "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+          "detail": "Retail SL above resistance 0.0496 \u2014 bandar sweeps here",
+          "dist_from_price_pct": 7.21
+        }
+      ],
+      "swing_extremes": [
+        {
+          "level": 0.04628,
+          "type": "\u26a0\ufe0f EQUAL LOWS",
+          "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+        },
+        {
+          "level": 0.04628,
+          "type": "\u26a0\ufe0f EQUAL LOWS",
+          "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+        },
+        {
+          "level": 0.0457,
+          "type": "\u26a0\ufe0f EQUAL LOWS",
+          "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+        }
+      ],
+      "smart_sl": {
+        "long": 0.04439,
+        "short": 0.049787,
+        "method": "ATR\u00d71.5, adjusted away from round numbers and obvious levels"
+      },
+      "warning": "\u26a0\ufe0f Jangan pasang SL di round number atau tepat di bawah support \u2014 itu target bandar"
+    }
+  },
+  "warnings": [
+    "\ud83c\udff4\u200d\u2620\ufe0f LIQUIDITY SWEEP DETECTED \u2014 Entry AFTER sweep, not before!",
+    "\ud83d\udcc9 Volume rendah (0.44x avg) \u2014 momentum melemah"
+  ],
+  "price": {
+    "close": 0.04675,
+    "high": 0.04738,
+    "low": 0.04629,
+    "volume": 53748786.0
+  }
+}
+=== Funding ===
+/Users/wahyusud/Documents/code/trading-chart/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+{
+  "symbol": "SIGN/USDT",
+  "funding_rate": -6.78e-06,
+  "funding_rate_pct": -0.0007,
+  "next_funding_time": "2026-03-07T12:00:00.000Z",
+  "mark_price": 0.04682652,
+  "index_price": 0.04680873,
+  "bias": "LONGS PAY (Bearish sentiment)",
+  "warning": null
+}
+=== Multi-TF ===
+/Users/wahyusud/Documents/code/trading-chart/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+🔀 Multi-TF Analysis: SIGN/USDT...
+📊 Analyzing SIGN/USDT on 5m...
+📊 Analyzing SIGN/USDT on 15m...
+📊 Analyzing SIGN/USDT on 30m...
+📊 Analyzing SIGN/USDT on 1h...
+📊 Analyzing SIGN/USDT on 4h...
+{
+  "symbol": "SIGN/USDT",
+  "mtf_verdict": "\ud83d\udd34 BEARISH ALIGNMENT",
+  "mtf_score": {
+    "bullish_tfs": 0,
+    "bearish_tfs": 3,
+    "neutral_tfs": 2
+  },
+  "tf_biases": {
+    "5m": "\ud83d\udfe1",
+    "15m": "\ud83d\udd34",
+    "30m": "\ud83d\udd34",
+    "1h": "\ud83d\udd34",
+    "4h": "\ud83d\udfe1"
+  },
+  "detailed_results": {
+    "5m": {
+      "symbol": "SIGN/USDT",
+      "timeframe": "5m",
+      "exchange": "binance",
+      "time": "2026-03-07T09:09:47.018179+00:00",
+      "overall_bias": "\ud83d\udfe1 NEUTRAL (41.2% bull / 58.8% bear)",
+      "bull_score": 3.5,
+      "bear_score": 5.0,
+      "indicators": {
+        "rsi": {
+          "value": 42.73,
+          "zone": "BEARISH",
+          "warning": null,
+          "bias": "BEARISH"
+        },
+        "stoch_rsi": {
+          "k": 86.98,
+          "d": 80.87,
+          "cross": "NONE",
+          "zone": "OVERBOUGHT"
+        },
+        "rsi_divergence": {
+          "divergence": "NONE",
+          "type": null,
+          "strength": "WEAK"
+        },
+        "bollinger": {
+          "upper": 0.049626,
+          "middle": 0.047413,
+          "lower": 0.0452,
+          "squeeze": false,
+          "position": "LOWER",
+          "width": 9.333234
+        },
+        "macd": {
+          "macd": -0.000682,
+          "signal": -0.00069,
+          "histogram": 8e-06,
+          "cross": "BULLISH_CROSS",
+          "above_zero": "False",
+          "momentum": "\ud83d\udfe2 Bullish Accelerating"
+        },
+        "vwap": {
+          "vwap": 0.04799,
+          "price_vs_vwap": "BELOW",
+          "diff_pct": -2.396,
+          "bias": "BEARISH"
+        },
+        "ema": {
+          "ema_9": 0.046791,
+          "ema_21": 0.047413,
+          "ema_50": 0.048026,
+          "ema_100": 0.04813,
+          "ema_200": 0.048262,
+          "price": 0.04684,
+          "trend": "BEARISH",
+          "stack": "\ud83d\udd34 PERFECT BEAR STACK"
+        },
+        "adx": {
+          "adx": 24.85,
+          "regime": "WEAK_TREND",
+          "direction": "BEARISH",
+          "di_plus": 20.57,
+          "di_minus": 23.58
+        },
+        "atr": {
+          "atr": 0.00098,
+          "atr_pct": 2.092,
+          "sl_long": 0.045371,
+          "sl_short": 0.048309
+        },
+        "candle_patterns": {
+          "patterns": [],
+          "signal": "NONE"
+        }
+      },
+      "structure": {
+        "sr_levels": {
+          "price": 0.04684,
+          "resistance": [
+            0.04812,
+            0.051,
+            0.05148
+          ],
+          "support": [
+            0.04467
+          ]
+        },
+        "breakout": {
+          "status": "\u23f8\ufe0f CONSOLIDATION",
+          "direction": "WAIT",
+          "range_high": 0.04998,
+          "range_low": 0.04467,
+          "vol_spike": "False",
+          "vol_ratio": 0.59
+        }
+      },
+      "manipulation": {
+        "wick_traps": {
+          "detected": false,
+          "traps": [],
+          "warning": null
+        },
+        "hunt_targets": {
+          "round_number_levels": [
+            {
+              "level": 0.046,
+              "side": "BELOW",
+              "dist_pct": 1.79,
+              "risk": "\ud83c\udfaf HIGH"
+            },
+            {
+              "level": 0.048,
+              "side": "ABOVE",
+              "dist_pct": 2.48,
+              "risk": "\ud83c\udfaf HIGH"
+            },
+            {
+              "level": 0.045,
+              "side": "BELOW",
+              "dist_pct": 3.93,
+              "risk": "\u26a0\ufe0f MEDIUM"
+            },
+            {
+              "level": 0.049,
+              "side": "ABOVE",
+              "dist_pct": 4.61,
+              "risk": "\u26a0\ufe0f MEDIUM"
+            }
+          ],
+          "sl_cluster_zones": [
+            {
+              "level": 0.044376,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.0447 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 5.26
+            },
+            {
+              "level": 0.048414,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.0481 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 3.36
+            },
+            {
+              "level": 0.051294,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.051 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 9.51
+            },
+            {
+              "level": 0.051774,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.0515 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 10.53
+            }
+          ],
+          "swing_extremes": [
+            {
+              "level": 0.04653,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            },
+            {
+              "level": 0.04662,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            },
+            {
+              "level": 0.0464,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            }
+          ],
+          "smart_sl": {
+            "long": 0.04537,
+            "short": 0.04831,
+            "method": "ATR\u00d71.5, adjusted away from round numbers and obvious levels"
+          },
+          "warning": "\u26a0\ufe0f Jangan pasang SL di round number atau tepat di bawah support \u2014 itu target bandar"
+        }
+      },
+      "warnings": [
+        "\ud83d\udcc9 Volume rendah (0.59x avg) \u2014 momentum melemah",
+        "\ud83d\udcc8 MACD bullish cross \u2014 momentum bangkit"
+      ],
+      "price": {
+        "close": 0.04684,
+        "high": 0.0473,
+        "low": 0.04629,
+        "volume": 25971401.0
+      }
+    },
+    "15m": {
+      "symbol": "SIGN/USDT",
+      "timeframe": "15m",
+      "exchange": "binance",
+      "time": "2026-03-07T09:09:49.280068+00:00",
+      "overall_bias": "\ud83d\udd34 BEARISH (72.7% bear)",
+      "bull_score": 1.5,
+      "bear_score": 4.0,
+      "indicators": {
+        "rsi": {
+          "value": 44.05,
+          "zone": "BEARISH",
+          "warning": null,
+          "bias": "BEARISH"
+        },
+        "stoch_rsi": {
+          "k": 10.49,
+          "d": 6.06,
+          "cross": "NONE",
+          "zone": "OVERSOLD"
+        },
+        "rsi_divergence": {
+          "divergence": "NONE",
+          "type": null,
+          "strength": "WEAK"
+        },
+        "bollinger": {
+          "upper": 0.051302,
+          "middle": 0.048448,
+          "lower": 0.045594,
+          "squeeze": false,
+          "position": "LOWER",
+          "width": 11.782448
+        },
+        "macd": {
+          "macd": -0.000271,
+          "signal": 8.8e-05,
+          "histogram": -0.000359,
+          "cross": "NONE",
+          "above_zero": "False",
+          "momentum": "\ud83d\udfe1 Bearish Decelerating"
+        },
+        "vwap": {
+          "vwap": 0.047971,
+          "price_vs_vwap": "BELOW",
+          "diff_pct": -2.253,
+          "bias": "BEARISH"
+        },
+        "ema": {
+          "ema_9": 0.047524,
+          "ema_21": 0.047979,
+          "ema_50": 0.048046,
+          "ema_100": 0.047104,
+          "ema_200": 0.044238,
+          "price": 0.04689,
+          "trend": "BULLISH",
+          "stack": "\ud83d\udd34 PERFECT BEAR STACK"
+        },
+        "adx": {
+          "adx": 29.98,
+          "regime": "TRENDING",
+          "direction": "BULLISH",
+          "di_plus": 26.12,
+          "di_minus": 21.81
+        },
+        "atr": {
+          "atr": 0.001573,
+          "atr_pct": 3.354,
+          "sl_long": 0.044531,
+          "sl_short": 0.049249
+        },
+        "candle_patterns": {
+          "patterns": [],
+          "signal": "NONE"
+        }
+      },
+      "structure": {
+        "sr_levels": {
+          "price": 0.04689,
+          "resistance": [
+            0.04819,
+            0.04846,
+            0.04965
+          ],
+          "support": [
+            0.04637,
+            0.04628,
+            0.04601
+          ]
+        },
+        "breakout": {
+          "status": "\u23f8\ufe0f CONSOLIDATION",
+          "direction": "WAIT",
+          "range_high": 0.05253,
+          "range_low": 0.04467,
+          "vol_spike": "False",
+          "vol_ratio": 0.44
+        }
+      },
+      "manipulation": {
+        "wick_traps": {
+          "detected": true,
+          "traps": [
+            {
+              "type": "\ud83d\udfe2 BULLISH WICK TRAP",
+              "detail": "Wick swept support 0.04637 but closed above \u2014 MM swept longs, expect reversal UP",
+              "level_swept": 0.04637,
+              "wick_low": 0.04467,
+              "candle_idx": -3,
+              "action": "LONG after confirmation"
+            },
+            {
+              "type": "\ud83d\udfe2 BULLISH WICK TRAP",
+              "detail": "Wick swept support 0.04628 but closed above \u2014 MM swept longs, expect reversal UP",
+              "level_swept": 0.04628,
+              "wick_low": 0.04467,
+              "candle_idx": -3,
+              "action": "LONG after confirmation"
+            },
+            {
+              "type": "\ud83d\udfe2 BULLISH WICK TRAP",
+              "detail": "Wick swept support 0.04601 but closed above \u2014 MM swept longs, expect reversal UP",
+              "level_swept": 0.04601,
+              "wick_low": 0.04467,
+              "candle_idx": -3,
+              "action": "LONG after confirmation"
+            }
+          ],
+          "warning": "\ud83c\udff4\u200d\u2620\ufe0f LIQUIDITY SWEEP DETECTED \u2014 Entry AFTER sweep, not before!"
+        },
+        "hunt_targets": {
+          "round_number_levels": [
+            {
+              "level": 0.046,
+              "side": "BELOW",
+              "dist_pct": 1.9,
+              "risk": "\ud83c\udfaf HIGH"
+            },
+            {
+              "level": 0.048,
+              "side": "ABOVE",
+              "dist_pct": 2.37,
+              "risk": "\ud83c\udfaf HIGH"
+            },
+            {
+              "level": 0.045,
+              "side": "BELOW",
+              "dist_pct": 4.03,
+              "risk": "\u26a0\ufe0f MEDIUM"
+            },
+            {
+              "level": 0.049,
+              "side": "ABOVE",
+              "dist_pct": 4.5,
+              "risk": "\u26a0\ufe0f MEDIUM"
+            }
+          ],
+          "sl_cluster_zones": [
+            {
+              "level": 0.045898,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.0464 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 2.12
+            },
+            {
+              "level": 0.045808,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.0463 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 2.31
+            },
+            {
+              "level": 0.045538,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.046 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 2.88
+            },
+            {
+              "level": 0.048662,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.0482 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 3.78
+            },
+            {
+              "level": 0.048932,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.0485 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 4.35
+            },
+            {
+              "level": 0.050122,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.0496 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 6.89
+            }
+          ],
+          "swing_extremes": [
+            {
+              "level": 0.04628,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            },
+            {
+              "level": 0.04628,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            },
+            {
+              "level": 0.0457,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            }
+          ],
+          "smart_sl": {
+            "long": 0.04453,
+            "short": 0.04925,
+            "method": "ATR\u00d71.5, adjusted away from round numbers and obvious levels"
+          },
+          "warning": "\u26a0\ufe0f Jangan pasang SL di round number atau tepat di bawah support \u2014 itu target bandar"
+        }
+      },
+      "warnings": [
+        "\ud83c\udff4\u200d\u2620\ufe0f LIQUIDITY SWEEP DETECTED \u2014 Entry AFTER sweep, not before!",
+        "\ud83d\udcc9 Volume rendah (0.44x avg) \u2014 momentum melemah"
+      ],
+      "price": {
+        "close": 0.04689,
+        "high": 0.04738,
+        "low": 0.04629,
+        "volume": 54271967.0
+      }
+    },
+    "30m": {
+      "symbol": "SIGN/USDT",
+      "timeframe": "30m",
+      "exchange": "binance",
+      "time": "2026-03-07T09:10:06.235347+00:00",
+      "overall_bias": "\ud83d\udd34 BEARISH (92.3% bear)",
+      "bull_score": 0.5,
+      "bear_score": 6.0,
+      "indicators": {
+        "rsi": {
+          "value": 45.22,
+          "zone": "BEARISH",
+          "warning": null,
+          "bias": "BEARISH"
+        },
+        "stoch_rsi": {
+          "k": 10.42,
+          "d": 22.39,
+          "cross": "NONE",
+          "zone": "OVERSOLD"
+        },
+        "rsi_divergence": {
+          "divergence": "NONE",
+          "type": null,
+          "strength": "WEAK"
+        },
+        "bollinger": {
+          "upper": 0.050213,
+          "middle": 0.047692,
+          "lower": 0.045171,
+          "squeeze": false,
+          "position": "LOWER",
+          "width": 10.571757
+        },
+        "macd": {
+          "macd": -0.000136,
+          "signal": 3.8e-05,
+          "histogram": -0.000175,
+          "cross": "NONE",
+          "above_zero": "False",
+          "momentum": "\ud83d\udd34 Bearish Accelerating"
+        },
+        "vwap": {
+          "vwap": 0.048008,
+          "price_vs_vwap": "BELOW",
+          "diff_pct": -2.495,
+          "bias": "BEARISH"
+        },
+        "ema": {
+          "ema_9": 0.047654,
+          "ema_21": 0.047902,
+          "ema_50": 0.046986,
+          "ema_100": 0.043567,
+          "ema_200": 0.038692,
+          "price": 0.04681,
+          "trend": "BULLISH",
+          "stack": "\ud83d\udfe1 MIXED"
+        },
+        "adx": {
+          "adx": 20.7,
+          "regime": "WEAK_TREND",
+          "direction": "BEARISH",
+          "di_plus": 18.61,
+          "di_minus": 21.66
+        },
+        "atr": {
+          "atr": 0.002097,
+          "atr_pct": 4.479,
+          "sl_long": 0.043665,
+          "sl_short": 0.049955
+        },
+        "candle_patterns": {
+          "patterns": [],
+          "signal": "NONE"
+        }
+      },
+      "structure": {
+        "sr_levels": {
+          "price": 0.04681,
+          "resistance": [
+            0.04819,
+            0.04846,
+            0.04965
+          ],
+          "support": [
+            0.04628,
+            0.04601,
+            0.0457
+          ]
+        },
+        "breakout": {
+          "status": "\u23f8\ufe0f CONSOLIDATION",
+          "direction": "WAIT",
+          "range_high": 0.05253,
+          "range_low": 0.04467,
+          "vol_spike": "False",
+          "vol_ratio": 0.26
+        }
+      },
+      "manipulation": {
+        "wick_traps": {
+          "detected": false,
+          "traps": [],
+          "warning": null
+        },
+        "hunt_targets": {
+          "round_number_levels": [
+            {
+              "level": 0.046,
+              "side": "BELOW",
+              "dist_pct": 1.73,
+              "risk": "\ud83c\udfaf HIGH"
+            },
+            {
+              "level": 0.048,
+              "side": "ABOVE",
+              "dist_pct": 2.54,
+              "risk": "\u26a0\ufe0f MEDIUM"
+            },
+            {
+              "level": 0.045,
+              "side": "BELOW",
+              "dist_pct": 3.87,
+              "risk": "\u26a0\ufe0f MEDIUM"
+            },
+            {
+              "level": 0.049,
+              "side": "ABOVE",
+              "dist_pct": 4.68,
+              "risk": "\u26a0\ufe0f MEDIUM"
+            }
+          ],
+          "sl_cluster_zones": [
+            {
+              "level": 0.045651,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.0463 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 2.48
+            },
+            {
+              "level": 0.045381,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.046 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 3.05
+            },
+            {
+              "level": 0.045071,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.0457 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 3.72
+            },
+            {
+              "level": 0.048819,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.0482 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 4.29
+            },
+            {
+              "level": 0.049089,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.0485 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 4.87
+            },
+            {
+              "level": 0.050279,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.0496 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 7.41
+            }
+          ],
+          "swing_extremes": [
+            {
+              "level": 0.03205,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            },
+            {
+              "level": 0.03205,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            },
+            {
+              "level": 0.03211,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            }
+          ],
+          "smart_sl": {
+            "long": 0.043664,
+            "short": 0.049956,
+            "method": "ATR\u00d71.5, adjusted away from round numbers and obvious levels"
+          },
+          "warning": "\u26a0\ufe0f Jangan pasang SL di round number atau tepat di bawah support \u2014 itu target bandar"
+        }
+      },
+      "warnings": [
+        "\ud83d\udcc9 Volume rendah (0.26x avg) \u2014 momentum melemah"
+      ],
+      "price": {
+        "close": 0.04681,
+        "high": 0.04738,
+        "low": 0.04629,
+        "volume": 55057901.0
+      }
+    },
+    "1h": {
+      "symbol": "SIGN/USDT",
+      "timeframe": "1h",
+      "exchange": "binance",
+      "time": "2026-03-07T09:10:08.868947+00:00",
+      "overall_bias": "\ud83d\udd34 BEARISH (69.2% bear)",
+      "bull_score": 2.0,
+      "bear_score": 4.5,
+      "indicators": {
+        "rsi": {
+          "value": 50.53,
+          "zone": "BULLISH",
+          "warning": null,
+          "bias": "BULLISH"
+        },
+        "stoch_rsi": {
+          "k": 7.54,
+          "d": 34.2,
+          "cross": "NONE",
+          "zone": "OVERSOLD"
+        },
+        "rsi_divergence": {
+          "divergence": "NONE",
+          "type": null,
+          "strength": "WEAK"
+        },
+        "bollinger": {
+          "upper": 0.050688,
+          "middle": 0.048258,
+          "lower": 0.045827,
+          "squeeze": true,
+          "position": "LOWER",
+          "width": 10.073271
+        },
+        "macd": {
+          "macd": 0.000991,
+          "signal": 0.001566,
+          "histogram": -0.000575,
+          "cross": "NONE",
+          "above_zero": "True",
+          "momentum": "\ud83d\udd34 Bearish Accelerating"
+        },
+        "vwap": {
+          "vwap": 0.048131,
+          "price_vs_vwap": "BELOW",
+          "diff_pct": -2.474,
+          "bias": "BEARISH"
+        },
+        "ema": {
+          "ema_9": 0.047868,
+          "ema_21": 0.04747,
+          "ema_50": 0.043658,
+          "ema_100": 0.038549,
+          "ema_200": 0.03353,
+          "price": 0.04694,
+          "trend": "BULLISH",
+          "stack": "\ud83d\udfe2 PERFECT BULL STACK"
+        },
+        "adx": {
+          "adx": 33.41,
+          "regime": "TRENDING",
+          "direction": "BULLISH",
+          "di_plus": 20.44,
+          "di_minus": 19.74
+        },
+        "atr": {
+          "atr": 0.002566,
+          "atr_pct": 5.466,
+          "sl_long": 0.043091,
+          "sl_short": 0.050789
+        },
+        "candle_patterns": {
+          "patterns": [],
+          "signal": "NONE"
+        }
+      },
+      "structure": {
+        "sr_levels": {
+          "price": 0.04694,
+          "resistance": [
+            0.04888,
+            0.04999,
+            0.05087
+          ],
+          "support": [
+            0.0457,
+            0.04561,
+            0.03289
+          ]
+        },
+        "breakout": {
+          "status": "\u23f8\ufe0f CONSOLIDATION",
+          "direction": "WAIT",
+          "range_high": 0.05253,
+          "range_low": 0.04467,
+          "vol_spike": "False",
+          "vol_ratio": 0.13
+        }
+      },
+      "manipulation": {
+        "wick_traps": {
+          "detected": false,
+          "traps": [],
+          "warning": null
+        },
+        "hunt_targets": {
+          "round_number_levels": [
+            {
+              "level": 0.046,
+              "side": "BELOW",
+              "dist_pct": 2.0,
+              "risk": "\ud83c\udfaf HIGH"
+            },
+            {
+              "level": 0.048,
+              "side": "ABOVE",
+              "dist_pct": 2.26,
+              "risk": "\ud83c\udfaf HIGH"
+            },
+            {
+              "level": 0.045,
+              "side": "BELOW",
+              "dist_pct": 4.13,
+              "risk": "\u26a0\ufe0f MEDIUM"
+            },
+            {
+              "level": 0.049,
+              "side": "ABOVE",
+              "dist_pct": 4.39,
+              "risk": "\u26a0\ufe0f MEDIUM"
+            }
+          ],
+          "sl_cluster_zones": [
+            {
+              "level": 0.04493,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.0457 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 4.28
+            },
+            {
+              "level": 0.04484,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.0456 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 4.47
+            },
+            {
+              "level": 0.03212,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.0329 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 31.57
+            },
+            {
+              "level": 0.04965,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.0489 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 5.77
+            },
+            {
+              "level": 0.05076,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.05 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 8.14
+            },
+            {
+              "level": 0.05164,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.0509 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 10.01
+            }
+          ],
+          "swing_extremes": [
+            {
+              "level": 0.02766,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            },
+            {
+              "level": 0.02767,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            },
+            {
+              "level": 0.02767,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            }
+          ],
+          "smart_sl": {
+            "long": 0.043091,
+            "short": 0.050789,
+            "method": "ATR\u00d71.5, adjusted away from round numbers and obvious levels"
+          },
+          "warning": "\u26a0\ufe0f Jangan pasang SL di round number atau tepat di bawah support \u2014 itu target bandar"
+        }
+      },
+      "warnings": [
+        "\ud83c\udfaf BB Squeeze \u2014 breakout imminent",
+        "\ud83d\udcc9 Volume rendah (0.13x avg) \u2014 momentum melemah"
+      ],
+      "price": {
+        "close": 0.04694,
+        "high": 0.04738,
+        "low": 0.04629,
+        "volume": 55694647.0
+      }
+    },
+    "4h": {
+      "symbol": "SIGN/USDT",
+      "timeframe": "4h",
+      "exchange": "binance",
+      "time": "2026-03-07T09:10:12.511381+00:00",
+      "overall_bias": "\ud83d\udfe1 NEUTRAL (62.5% bull / 37.5% bear)",
+      "bull_score": 2.5,
+      "bear_score": 1.5,
+      "indicators": {
+        "rsi": {
+          "value": 71.91,
+          "zone": "OVERBOUGHT",
+          "warning": "\u26a0\ufe0f Caution longs",
+          "bias": "BEARISH"
+        },
+        "stoch_rsi": {
+          "k": 30.94,
+          "d": 42.33,
+          "cross": "NONE",
+          "zone": "NEUTRAL"
+        },
+        "rsi_divergence": {
+          "divergence": "NONE",
+          "type": null,
+          "strength": "WEAK"
+        },
+        "bollinger": {
+          "upper": 0.055379,
+          "middle": 0.038712,
+          "lower": 0.022046,
+          "squeeze": false,
+          "position": "UPPER",
+          "width": 86.104823
+        },
+        "macd": {
+          "macd": 0.005405,
+          "signal": 0.004726,
+          "histogram": 0.000679,
+          "cross": "NONE",
+          "above_zero": "True",
+          "momentum": "\ud83d\udfe1 Bullish Decelerating"
+        },
+        "vwap": {
+          "vwap": 0.047957,
+          "price_vs_vwap": "BELOW",
+          "diff_pct": -2.121,
+          "bias": "BEARISH"
+        },
+        "ema": {
+          "ema_9": 0.045536,
+          "ema_21": 0.040269,
+          "ema_50": 0.034001,
+          "ema_100": 0.030724,
+          "ema_200": 0.030124,
+          "price": 0.04694,
+          "trend": "BULLISH",
+          "stack": "\ud83d\udfe2 PERFECT BULL STACK"
+        },
+        "adx": {
+          "adx": 60.63,
+          "regime": "STRONG_TREND",
+          "direction": "BULLISH",
+          "di_plus": 35.94,
+          "di_minus": 9.13
+        },
+        "atr": {
+          "atr": 0.00375,
+          "atr_pct": 7.989,
+          "sl_long": 0.041315,
+          "sl_short": 0.052565
+        },
+        "candle_patterns": {
+          "patterns": [
+            {
+              "name": "BULL_PIN_BAR",
+              "bias": "BULLISH",
+              "emoji": "\ud83d\udfe2"
+            }
+          ],
+          "signal": "BULLISH"
+        }
+      },
+      "structure": {
+        "sr_levels": {
+          "price": 0.04694,
+          "resistance": [
+            0.05372
+          ],
+          "support": [
+            0.02711,
+            0.02708,
+            0.02513
+          ]
+        },
+        "breakout": {
+          "status": "\u23f8\ufe0f CONSOLIDATION",
+          "direction": "WAIT",
+          "range_high": 0.05372,
+          "range_low": 0.02366,
+          "vol_spike": "False",
+          "vol_ratio": 0.73
+        }
+      },
+      "manipulation": {
+        "wick_traps": {
+          "detected": true,
+          "traps": [
+            {
+              "type": "\ud83d\udd34 INVERSE V (PUMP & DUMP)",
+              "detail": "Sharp pump followed by full reversal \u2014 classic distribution",
+              "action": "SHORT or AVOID"
+            }
+          ],
+          "warning": "\ud83c\udff4\u200d\u2620\ufe0f LIQUIDITY SWEEP DETECTED \u2014 Entry AFTER sweep, not before!"
+        },
+        "hunt_targets": {
+          "round_number_levels": [
+            {
+              "level": 0.046,
+              "side": "BELOW",
+              "dist_pct": 2.0,
+              "risk": "\ud83c\udfaf HIGH"
+            },
+            {
+              "level": 0.048,
+              "side": "ABOVE",
+              "dist_pct": 2.26,
+              "risk": "\ud83c\udfaf HIGH"
+            },
+            {
+              "level": 0.045,
+              "side": "BELOW",
+              "dist_pct": 4.13,
+              "risk": "\u26a0\ufe0f MEDIUM"
+            },
+            {
+              "level": 0.049,
+              "side": "ABOVE",
+              "dist_pct": 4.39,
+              "risk": "\u26a0\ufe0f MEDIUM"
+            }
+          ],
+          "sl_cluster_zones": [
+            {
+              "level": 0.025985,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.0271 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 44.64
+            },
+            {
+              "level": 0.025955,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.0271 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 44.71
+            },
+            {
+              "level": 0.024005,
+              "type": "\ud83d\udd34 LONG SL CLUSTER",
+              "detail": "Retail SL below support 0.0251 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 48.86
+            },
+            {
+              "level": 0.054845,
+              "type": "\ud83d\udfe2 SHORT SL CLUSTER",
+              "detail": "Retail SL above resistance 0.0537 \u2014 bandar sweeps here",
+              "dist_from_price_pct": 16.84
+            }
+          ],
+          "swing_extremes": [
+            {
+              "level": 0.02661,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            },
+            {
+              "level": 0.02656,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            },
+            {
+              "level": 0.02439,
+              "type": "\u26a0\ufe0f EQUAL LOWS",
+              "detail": "Equal lows = obvious support \u2192 bandar will sweep below"
+            }
+          ],
+          "smart_sl": {
+            "long": 0.041315,
+            "short": 0.052565,
+            "method": "ATR\u00d71.5, adjusted away from round numbers and obvious levels"
+          },
+          "warning": "\u26a0\ufe0f Jangan pasang SL di round number atau tepat di bawah support \u2014 itu target bandar"
+        }
+      },
+      "warnings": [
+        "\u26a0\ufe0f Caution longs",
+        "\ud83c\udff4\u200d\u2620\ufe0f LIQUIDITY SWEEP DETECTED \u2014 Entry AFTER sweep, not before!"
+      ],
+      "price": {
+        "close": 0.04694,
+        "high": 0.0484,
+        "low": 0.04467,
+        "volume": 711854236.0
+      }
+    }
+  },
+  "analysis_time": "2026-03-07T09:10:12.511450+00:00"
+}
+=== L/S Ratio ===
+/Users/wahyusud/Documents/code/trading-chart/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+{
+  "symbol": "SIGN/USDT",
+  "period": "5m",
+  "long_short_ratio": 0.4767,
+  "long_pct": 32.28,
+  "short_pct": 67.72,
+  "crowd_bias": "\ud83d\udd34 CROWD SHORT \u2014 Majority bearish",
+  "contrarian_note": "\u26a0\ufe0f Contrarian: Consider long if at support",
+  "timestamp": 1772873100000
+}
+=== Open Interest ===
+/Users/wahyusud/Documents/code/trading-chart/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+{
+  "symbol": "SIGN/USDT",
+  "open_interest": 621674441.0,
+  "open_interest_usd": 0,
+  "timestamp": "2026-03-07T09:10:10.104Z",
+  "note": "Cross-reference with price direction: OI\u2191+Price\u2191=Strong Trend, OI\u2191+Price\u2193=Short Buildup"
+}
+=== Orderbook ===
+/Users/wahyusud/Documents/code/trading-chart/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+{
+  "symbol": "SIGN/USDT",
+  "best_bid": 0.04695,
+  "best_ask": 0.04696,
+  "spread": 1e-05,
+  "spread_pct": 0.0213,
+  "total_bid_volume": 1050167.0,
+  "total_ask_volume": 1291566.0,
+  "bid_ask_imbalance": 44.85,
+  "bias": "SELL PRESSURE",
+  "top_bids": [
+    [
+      0.04695,
+      21805.0
+    ],
+    [
+      0.04694,
+      24813.0
+    ],
+    [
+      0.04693,
+      41983.0
+    ],
+    [
+      0.04692,
+      52852.0
+    ],
+    [
+      0.04691,
+      64132.0
+    ]
+  ],
+  "top_asks": [
+    [
+      0.04696,
+      212.0
+    ],
+    [
+      0.04697,
+      10212.0
+    ],
+    [
+      0.04698,
+      39804.0
+    ],
+    [
+      0.04699,
+      41702.0
+    ],
+    [
+      0.047,
+      57957.0
+    ]
+  ]
+}

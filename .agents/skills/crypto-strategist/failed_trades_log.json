@@ -1,0 +1,11 @@
+[
+    {
+        "symbol": "DEGO/USDT",
+        "date": "2026-03-09",
+        "trade_type": "Contrarian LONG",
+        "condition": "ADX < 20 (Ranging/Choppy) AND Volume < 1.0x avg AND Funding Rate < -0.1%",
+        "result": "FAILED",
+        "lesson": "Never force a contrarian short-squeeze setup if there is no volume (ADX < 20). Negative funding without volume leads to a slow bleed-out, not a squeeze.",
+        "warning_template": "⚠️ MEMORY RECALL (DEGO CASE): Setup ini identik dengan kegagalan DEGO. Squeeze tanpa volume = pendarahan lambat. Trade ini berpotensi menjadi PANGGUNG BUNUH DIRI."
+    }
+]
