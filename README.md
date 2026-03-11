@@ -16,8 +16,33 @@
 1. **Market Scanner** (`market_scanner.py`): Scanner canggih untuk menganalisa peluang volatilitas, koin yang sedang breakout, dan penyedia sentimen secara cepat.
 2. **Breakout & Tech-Analysis Engine** (`breakout_detector.py`): Penganalisa multi-timeframe (5m, 15m, 30m, 1h, 4h). Dilengkapi dengan RSI, StochRSI, MACD, Bollinger Bands, VWAP, EMA Stack, hingga ADX untuk deteksi tren yang kuat, likuidasi harga, maupun konfirmasi divergence.
 3. **Signal Generator** (`signal_engine.py`): Menciptakan sinyal trading dengan sistem *Weighted Confidence Scoring* (Prioritas terhadap momentum indikator yang *Leading* mengungguli yang *Lagging*).
-4. **CCXT Interface** (`ccxt_interface.py`): Sistem penarik data *real-time* orderbook, OHLCV, *Funding Rate*, *Long/Short Ratio*, *Open Interest*, yang digunakan oleh skrip lain.
-5. **Backtester** (`backtester.py`): Menguji sinyal dan rule ke data historis.
+4. CCXT Interface (ccxt_interface.py): Sistem penarik data real-time orderbook, OHLCV, Funding Rate, Long/Short Ratio, Open Interest, yang digunakan oleh skrip lain.
+5. Backtester (backtester.py): Menguji sinyal dan rule ke data historis.
+
+---
+
+## 📈 Indikator Utama Analisa Teknikal
+Berikut adalah indikator dan sinyal teknikal yang digunakan oleh sistem `breakout_detector.py` dan `signal_engine.py` untuk membacakan arah *leading-vs-lagging* momentum:
+- **RSI & StochRSI**: Deteksi pergerakan masuk zona (Oversold/Overbought). Sangat penting untuk melacak **RSI Divergence** sebagai sinyal pembalikan arah paling valid.
+- **Bollinger Bands (BB)**: Pendeteksi tingkat *Volatility Squeeze* (Posisi Sideways) vs pelebaran pita.
+- **MACD (Moving Average Convergence Divergence)**: Sebagai kompas tren pergeseran sinyal (*Cross Over / Under*).
+- **EMA Stack (Exponential Moving Average)**: Formasi Moving Average dari rentang 9, 21, 50, 100, hingga 200 EMA (sebagai *historic lagging trend*).
+- **VWAP (Volume Weighted Average Price)**: Khusus pergerakan intraday, membaca dominasi harga rata-rata berdasarkan total perpindahan volume (indikator perlindungan / magnet).
+- **ADX (Average Directional Index)**: Digunakan murni sebagai indikator **Market Regime**:
+  - `ADX > 20`: Market bergerak dalam tren jelas, algoritma diizinkan melakukan *breakout plays*.
+  - `ADX < 20`: Market di kondisi rentan/Ranging/Sideways. Setup trading bisa diblok kecuali target konfirmasi *mean-reversion/scalp kecil*.
+- **Candle Patterns**: Target penelusuran pola candle terpenting seperti *Engulfing*, *Doji*, *Hammer*, dan *Pin Bar*.
+
+---
+
+## 📋 Metrik & Spesifikasi Khusus Market Sentimen (Futures)
+Karena sistem dirancang 100% untuk eksekusi di pasar *Binance Futures (USDT-M Perpetual)*, **Crypto-AI Strategist** mempertimbangkan kondisi fundamental dan pergerakan manipulasi *On-Chain* di balik layar:
+
+1. **Volume Profile Analysis**: Validasi lonjakan volume (minimal `1.5x` spike) pada tiap *breakout candle*.
+2. **Open Interest (OI)**: Mendeteksi apakah tekanan *trend* murni karena posisi yang baru terbangun (uang segar/baru masuk ke *market*) atau sebuah pancingan belaka (*liquidation trap*).
+3. **Funding Rate**: Memonitor arah mayoritas pelaku pasar. Mendukung Setup Contrarian (*melawan arus pasar*) bila Rate positif ekstrim maupun sebaliknya, **dengan syarat adanya *Volume***.
+4. **Long/Short Ratio**: Validasi *crowd positioning* pasar (Mencari jebakan di saat rasio terlalu berat (*L/S > 1.5 atau < 0.7*)).
+5. **Liquidation Zones Detection (Smart Money Tracking)**: Peta pergerakan di mana target level psikologi *Stop Loss retail* berkumpul (Round Numbers dan formasi *Equal Low/High* yang menjadi sasaran empuk *Market Makers*).
 
 ---
 
